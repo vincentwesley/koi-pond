@@ -4,7 +4,7 @@ A living koi pond in the browser. The water, light and season follow your own cl
 
 Live: https://vincentwesley.github.io/koi-pond/ (embeddable canvas-only mode: `?embed=1`).
 
-![Koi Pond: koi swimming among ripples and lotus leaves](docs/screenshots/koi-pond.jpg)
+![Koi Pond, a ten-second clip: food drops into a spring pond, rings spread, koi swim over to eat and petals drift past](docs/screenshots/demo.webp)
 
 - Ripple height-field simulation on the GPU with refraction, soft shadows and bloom. Works without float render targets (falls back to packed RGBA8).
 - Ink-outlined koi (kohaku, asagi, ogon, showa, shusui, sanke, tancho, kumonryu, doitsu, chagoi) with long butterfly-style fins, swimming alone or in loose pairs.
@@ -26,6 +26,7 @@ npm test           # unit tests (spine, ripple, drift)
 npm run build      # static site in dist/
 npm run e2e        # Playwright + axe (builds first; needs Playwright's Chromium)
 npm run shots      # headless screenshots into qa-output/ (after build)
+node scripts/demo-clip.mjs   # re-records the README clip (after build; needs ffmpeg)
 ```
 
 Requires Node 24 (`.nvmrc`).
