@@ -2,10 +2,11 @@
 
 ## Status
 - Status: Shipped
-- Updated: 2026-12-21
-- This session: added this Status block so the DevPulse hub can show the project's stage (docs only, no code change). The 21 Dec live-site check was clean at 375 px and desktop, both themes.
+- Updated: 2026-12-25
+- This session (24 Dec, builder): the open draft (#7 cover) and Dependabot #1 are now one draft, so Vin merges once. Same draft: a ten-second clip at the top of the README (docs/screenshots/demo.webp, 297 KB, recorded by scripts/demo-clip.mjs from the local build; WebP because the same clip as a GIF is over 2 MB). Also (25 Dec): the README opens with the live link, the stage and a picture; the site asks browsers to always use HTTPS. Dependabot now follows house's preset (monthly, one group, a week's wait after a release).
+- Earlier: cover picture docs/screenshots/koi-pond.jpg (1280x800, local build) in the README and a new .devpulse.json, so the DevPulse hub has a cover and live link (docs only). Bug hunt the same day: no real bugs.
 - Next step: optional: listen to the ambience once and tune the gains by ear.
-- Waiting on Vin: merge #4 (then close #2, which #4 replaces), #3 (X link @Vinnql_) and Dependabot #1.
+- Waiting on Vin: merge the cover draft and Dependabot #1.
 
 Continue work on **Koi Pond** (public repo github.com/vincentwesley/koi-pond, live at https://vincentwesley.github.io/koi-pond/ via gh-pages).
 Finish pass done 2026-10-26: typecheck, unit tests (16), e2e + axe (one spec at a time) and build green; screenshots read. Only do what the owner asks.
@@ -17,7 +18,7 @@ Finish pass done 2026-10-26: typecheck, unit tests (16), e2e + axe (one spec at 
 ## How to work here
 - Commit locally with the vincentwesley noreply identity; run `_house/check-identity.sh` before any push. No visibility change without the owner's OK.
 - Checks: `npm run typecheck && npm test && npm run build`, then `npm run e2e` (builds, runs one spec at a time with `--workers=1`) and `npm run shots`. Headless only, one browser run at a time.
-- Deploy: `MSYS_NO_PATHCONV=1 npx vite build --base=/koi-pond/`, publish `dist/` to the `gh-pages` branch. Never move the URL (the portfolio CSP allow-lists `https://vincentwesley.github.io`). GH Pages ignores `public/_headers`.
+- Deploy: by itself. A merge into `main` runs `.github/workflows/deploy.yml`, which builds with `--base=/koi-pond/` and puts `dist/` on the `gh-pages` branch (Settings > Pages keeps serving that branch). Never move the URL (the portfolio CSP allow-lists `https://vincentwesley.github.io`). GH Pages ignores `public/_headers`.
 - No CI (Actions minutes are limited): verify locally.
 
 ## Current state
