@@ -2,10 +2,10 @@
 
 ## Status
 - Status: Shipped
-- Updated: 2026-12-21
-- This session: added this Status block so the DevPulse hub can show the project's stage (docs only, no code change). The 21 Dec live-site check was clean at 375 px and desktop, both themes.
+- Updated: 2026-12-22
+- This session: cover picture docs/screenshots/koi-pond.jpg (1280x800, local build) in the README and a new .devpulse.json, so the DevPulse hub has a cover and live link (docs only). Bug hunt the same day: no real bugs.
 - Next step: optional: listen to the ambience once and tune the gains by ear.
-- Waiting on Vin: merge #4 (then close #2, which #4 replaces), #3 (X link @Vinnql_) and Dependabot #1.
+- Waiting on Vin: merge the cover draft and Dependabot #1.
 
 Continue work on **Koi Pond** (public repo github.com/vincentwesley/koi-pond, live at https://vincentwesley.github.io/koi-pond/ via gh-pages).
 Finish pass done 2026-10-26: typecheck, unit tests (16), e2e + axe (one spec at a time) and build green; screenshots read. Only do what the owner asks.

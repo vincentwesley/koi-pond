@@ -4,6 +4,8 @@ A living koi pond in the browser. The water, light and season follow your own cl
 
 Live: https://vincentwesley.github.io/koi-pond/ (embeddable canvas-only mode: `?embed=1`).
 
+![Koi Pond: koi swimming among ripples and lotus leaves](docs/screenshots/koi-pond.jpg)
+
 - Ripple height-field simulation on the GPU with refraction, soft shadows and bloom. Works without float render targets (falls back to packed RGBA8).
 - Ink-outlined koi (kohaku, asagi, ogon, showa, shusui, sanke, tancho, kumonryu, doitsu, chagoi) with long butterfly-style fins, swimming alone or in loose pairs.
 - Mood engine (`src/mood.ts`): time of day and season from the local clock, no network. Override with `?time=dawn|day|golden|dusk|night` and `?season=spring|summer|autumn|winter`.
