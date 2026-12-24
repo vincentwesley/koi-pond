@@ -18,7 +18,7 @@ Finish pass done 2026-10-26: typecheck, unit tests (16), e2e + axe (one spec at 
 ## How to work here
 - Commit locally with the vincentwesley noreply identity; run `_house/check-identity.sh` before any push. No visibility change without the owner's OK.
 - Checks: `npm run typecheck && npm test && npm run build`, then `npm run e2e` (builds, runs one spec at a time with `--workers=1`) and `npm run shots`. Headless only, one browser run at a time.
-- Deploy: `MSYS_NO_PATHCONV=1 npx vite build --base=/koi-pond/`, publish `dist/` to the `gh-pages` branch. Never move the URL (the portfolio CSP allow-lists `https://vincentwesley.github.io`). GH Pages ignores `public/_headers`.
+- Deploy: by itself. A merge into `main` runs `.github/workflows/deploy.yml`, which builds with `--base=/koi-pond/` and puts `dist/` on the `gh-pages` branch (Settings > Pages keeps serving that branch). Never move the URL (the portfolio CSP allow-lists `https://vincentwesley.github.io`). GH Pages ignores `public/_headers`.
 - No CI (Actions minutes are limited): verify locally.
 
 ## Current state
