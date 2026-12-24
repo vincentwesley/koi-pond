@@ -2,8 +2,9 @@
 
 ## Status
 - Status: Shipped
-- Updated: 2026-12-22
-- This session: cover picture docs/screenshots/koi-pond.jpg (1280x800, local build) in the README and a new .devpulse.json, so the DevPulse hub has a cover and live link (docs only). Bug hunt the same day: no real bugs.
+- Updated: 2026-12-24
+- This session (24 Dec, builder): the open draft (#7 cover) and Dependabot #1 are now one draft, so Vin merges once.
+- Earlier: cover picture docs/screenshots/koi-pond.jpg (1280x800, local build) in the README and a new .devpulse.json, so the DevPulse hub has a cover and live link (docs only). Bug hunt the same day: no real bugs.
 - Next step: optional: listen to the ambience once and tune the gains by ear.
 - Waiting on Vin: merge the cover draft and Dependabot #1.
 
