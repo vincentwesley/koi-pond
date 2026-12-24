@@ -2,8 +2,8 @@
 
 ## Status
 - Status: Shipped
-- Updated: 2026-12-24
-- This session (24 Dec, builder): the open draft (#7 cover) and Dependabot #1 are now one draft, so Vin merges once. Same draft: a ten-second clip at the top of the README (docs/screenshots/demo.webp, 297 KB, recorded by scripts/demo-clip.mjs from the local build; WebP because the same clip as a GIF is over 2 MB).
+- Updated: 2026-12-25
+- This session (24 Dec, builder): the open draft (#7 cover) and Dependabot #1 are now one draft, so Vin merges once. Same draft: a ten-second clip at the top of the README (docs/screenshots/demo.webp, 297 KB, recorded by scripts/demo-clip.mjs from the local build; WebP because the same clip as a GIF is over 2 MB). Also (25 Dec): the README opens with the live link, the stage and a picture; the site asks browsers to always use HTTPS. Dependabot now follows house's preset (monthly, one group, a week's wait after a release).
 - Earlier: cover picture docs/screenshots/koi-pond.jpg (1280x800, local build) in the README and a new .devpulse.json, so the DevPulse hub has a cover and live link (docs only). Bug hunt the same day: no real bugs.
 - Next step: optional: listen to the ambience once and tune the gains by ear.
 - Waiting on Vin: merge the cover draft and Dependabot #1.

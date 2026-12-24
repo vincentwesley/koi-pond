@@ -2,7 +2,7 @@
 
 A living koi pond in the browser. The water, light and season follow your own clock and calendar: sandy and warm in the morning, amber at golden hour, lavender at dusk, a firefly night with a moon streak, autumn leaves, spring blossom, summer lotus and dragonflies, winter ice. Tap or drag to make ripples; koi swim over to investigate and eat the food you drop.
 
-Live: https://vincentwesley.github.io/koi-pond/ (embeddable canvas-only mode: `?embed=1`).
+**Live:** https://vincentwesley.github.io/koi-pond/ (canvas only, for embedding: `?embed=1`) · **Stage:** finished; only real bugs get fixed
 
 ![Koi Pond, a ten-second clip: food drops into a spring pond, rings spread, koi swim over to eat and petals drift past](docs/screenshots/demo.webp)
 
